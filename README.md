@@ -24,19 +24,21 @@
 name: Arpan Mukherjee
 located_in: India
 current_focus: Full-Stack Development & Systems Programming
-education: Computer Science
+education: MCA @ CHRIST (Deemed to be University), Bengaluru
+currently: Business Systems Analyst Intern @ The Flying Panda
 
 fields_of_interest:
   - Full-Stack Web Development
+  - Backend Systems & Cloud Infrastructure (AWS, Kubernetes, Terraform)
   - Peer-to-Peer Systems & Networking
   - Android Development
-  - AI / Chatbots
-  - Blockchain & Decentralized Apps
+  - AI / Chatbots & Cybersecurity
 
 currently_building:
   - "🔮 Upside Down Communicator — Tactical HUD-themed multi-mode communication system"
-  - "🔒 Procto — Proctoring platform built with Next.js & TypeScript"
-  - "🔗 Peer-to-Peer Academic Library — Decentralized file sharing in Go"
+  - "🔒 Procto — AI-powered exam proctoring platform (Node.js, PostgreSQL, Prisma, Docker)"
+  - "🔗 The Knowledge Exchange — Peer-to-Peer Academic Library (Go + Next.js)"
+  - "🛡️ CyberSentinel — Phishing/scam detection system (MCA Specialization Project)"
 
 fun_fact: "I build chatbots for mining and tactical communicators inspired by Stranger Things 🎄"
 ```
@@ -63,6 +65,13 @@ fun_fact: "I build chatbots for mining and tactical communicators inspired by St
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 
 **Tools & Platforms**
 
@@ -106,19 +115,19 @@ A **Stranger Things-inspired** tactical communication system featuring 6 unique 
 <td width="50%">
 
 ### [🔒 Procto](https://github.com/Arpan7125/procto)
-An advanced **proctoring platform** (SPD project) designed for secure online examination monitoring. Features a premium UI with glassmorphism effects and robust authentication.
+An advanced **AI-powered proctoring platform** (SPD project) designed for secure online examination monitoring. Features a premium UI with glassmorphism effects and robust authentication.
 
-`TypeScript` `Next.js` `React` `Supabase`
+`TypeScript` `Next.js` `React` `PostgreSQL` `Prisma` `Docker`
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### [🔗 Peer-to-Peer Academic](https://github.com/Arpan7125/Pear-to-pear-academic)
-A **decentralized peer-to-peer** academic resource sharing platform built in Go. Enables direct file transfer without central servers using P2P networking protocols.
+### [🔗 The Knowledge Exchange](https://github.com/Arpan7125/Pear-to-pear-academic)
+A **decentralized peer-to-peer** academic resource sharing platform built in Go with a Next.js frontend. Enables direct file transfer without central servers using P2P networking protocols.
 
-`Go` `P2P Networking`
+`Go` `Next.js` `P2P Networking`
 
 </td>
 <td width="50%">
@@ -134,17 +143,17 @@ A native **Android application** built with Android Studio, showcasing mobile de
 <td width="50%">
 
 ### [🤖 Mining Chatbot 2.0](https://github.com/Arpan7125/chatbot2.0)
-An AI-powered **chatbot for the mining industry**, providing intelligent responses and domain-specific assistance using natural language processing.
+An AI-powered **chatbot for the mining industry**, providing intelligent responses and domain-specific assistance using natural language processing. Built on the back of a Smart India Hackathon-winning AI Mining Law Chatbot.
 
 `HTML` `Python` `NLP`
 
 </td>
 <td width="50%">
 
-### [💰 JPMC Forage — Midas](https://github.com/Arpan7125/forage-midas)
-Completed the **JP Morgan Chase Advanced Software Engineering** virtual experience program, working on the Midas financial platform with real-world transaction processing.
+### [🚕 High-Concurrency IRCTC Booking API](https://github.com/Arpan7125)
+A **train ticket booking backend in Go**, built to handle high concurrency with worker pools and optimistic locking to prevent double-booking under load.
 
-`Software Engineering` `Finance`
+`Go` `Concurrency` `Backend Systems`
 
 </td>
 </tr>
@@ -179,7 +188,7 @@ Completed the **JP Morgan Chase Advanced Software Engineering** virtual experien
     <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   &nbsp;
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN">
+  <a href="https://linkedin.com/in/arpan-mukherjee">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
